@@ -63,30 +63,30 @@ Quotas: 12 Councillors (7.7%), 10 Councillors (9.1%), 9 Councillors (10.0%), 8 C
 | --- | --- | --- | --- |
 | 1. Hobart City | 31.0% | 4.0 (7.7%) | 2 |
 | 2. Kingborough | 21.7% | 2.4 (9.1%) | 2 |
-| 3. Tasman | 19.1% | 1.5 (12.5%) | 0 |
+| 3. Clarence City | 14.5% | 1.9 (7.7%) | 1 |
 | 4. Huon Valley | 18.1% | 1.8 (10.0%) | 2 |
-| 5. Clarence City | 14.5% | 1.9 (7.7%) | 1 |
-| 6. Sorell | 12.3% | 1.2 (10.0%) | 0 |
-| 7. Flinders | 12.2% | 1.0 (12.5%) | 0 |
-| 8. Glenorchy City | 11.8% | 1.3 (9.1%) | 0 |
-| Break O'Day | 11.7% | 1.2 (10.0 %) | 0 |
-| West Tamar | 11.3% | 1.1 (10.0%) | 0 |
-| Launceston City | 10.6 | 1.4 (7.7%) | 1 |
-| Glamorgan-Spring Bay | 10.3% | 0.8 (12.5%) | 0 |
-| Meander Valley | 8.2% | 0.8 (10.0%) | 0 |
-| Kentish | 7.2% | 0.7 (10.0%) | 0 |
-| Derwent Valley | 7.0% | 0.6 (11.1%) | 0 | 
-| Brighton | 5.795562% | | 0 | 
-| Southern Midlands | 5.590266% | | 0 |
-| Northern Midlands | 5.415691% | | 0 |
-| Central Coast | 5.392384% | | 0 |
-| Dorset | 4.926654% | | 0 |
-| George Town | 4.791966% | | 0 |
-| Devonport City | 4.735202% | | 0 |
-| Latrobe | 4.625826% | | 0 |
-| Waratah-Wynyard | 4.540059% | | 0 |
-| Central Highlands | 4.415274% | | 0 |
-| Burnie City | 4.294049% | | 0 |
-| King Island | 4.191617% | | 0 |
-| West Coast | 3.898305% | | 0 |
-| Circular Head | 2.275633% | | 0 |
+| 5. Tasman | 19.1% | 1.5 (12.5%) | 0 |
+| 6. Launceston City | 10.6% | 1.4 (7.7%) | 1 |
+| 7. Glenorchy City | 11.8% | 1.3 (9.1%) | 0 |
+| 8. Sorell | 12.3% | 1.2 (10.0%) | 0 |
+| 9. Break O'Day | 11.7% | 1.2 (10.0 %) | 0 |
+| 10. West Tamar | 11.3% | 1.1 (10.0%) | 0 |
+| 11. Flinders | 12.2% | 1.0 (12.5%) | 0 |
+| 12. Glamorgan-Spring Bay | 10.3% | 0.8 (12.5%) | 0 |
+| 13. Meander Valley | 8.2% | 0.8 (10.0%) | 0 |
+| 14. Kentish | 7.2% | 0.7 (10.0%) | 0 |
+| 15. Derwent Valley | 7.0% | 0.6 (11.1%) | 0 | 
+| 16. Brighton | 5.8% | 0.6 (10.0%) | 0 | 
+| 17. Southern Midlands | 5.6% | 0.5 (11.1%) | 0 |
+| 18. Northern Midlands | 5.4% | 0.5 (10.0%) | 0 |
+| 19. Central Coast | 5.4% | 0.5 (10.0%) | 0 |
+| 20. Dorset | 4.9% | 0.5 (10.0%) | 0 |
+| 21. George Town | 4.8% | 0.5 (10.0%) | 0 |
+| 22. Devonport City | 4.7% | 0.5 (10.0%) | 0 |
+| 23. Latrobe | 4.6% | 0.5 (10.0%) | 0 |
+| 24. Waratah-Wynyard | 4.5% | 0.4 (11.1%) | 0 |
+| 25. Central Highlands | 4.4% | 0.4 (10.0%) | 0 |
+| 26. Burnie City | 4.3% | 0.4 (10.0%) | 0 |
+| 27. King Island | 4.2% | 0.4 (10.0%) | 0 |
+| 28. West Coast | 3.9% | 0.4 (10.0%) | 0 |
+| 29. Circular Head | 2.3% | 0.2 (10.0%) | 0 |
