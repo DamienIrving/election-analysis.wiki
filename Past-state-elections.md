@@ -1,3 +1,5 @@
+## Overall Results
+
 ### State2018 
 
 (Liberals win; 25 seats)
@@ -106,4 +108,18 @@ Franklin: 11.9% #
 
 ### State1982
 
-Clark: 8.6%  
+Clark: 8.6% 
+
+## Summary of close calls
+
+The number of MPs in the Legislative Assembly was reduced from 35 to 25 for the 1998 election.
+Here's a list of our close calls since 1998
+(i.e. where the Tasmanian Greens group ticket primary vote was less than a quota):
+- 11.4% Missed out (Lyons, 2014)
+- 12.0% Missed out (Braddon, 2002)
+- 12.7% Kim Booth elected (Bass, 2014)
+- 13.1% Peg Putt elected (Clark, 1998)
+- 13.6% Kim Booth elected (Bass, 2006)
+- 13.8% Basil O'Halloran elected (Braddon, 2014)
+- 14.4% Rosalie Woodruff elected (Franklin, 2014)
+- 15.8% Tim Morris elected (Lyons, 2006) 
